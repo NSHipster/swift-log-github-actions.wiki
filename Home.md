@@ -1,1 +1,3 @@
-Welcome to the swift-log-github-actions wiki!
+# Types
+
+  - [GitHubActionsLogHandler](GitHubActionsLogHandler)
